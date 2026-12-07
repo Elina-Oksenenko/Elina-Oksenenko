@@ -25,7 +25,7 @@ I am a third-year undergraduate physics student at the Russian State Hydrometeor
 
 ## Research Publications
 
-**1) Neutron and Gamma Pulse Separation Using Conformal Prediction under Noise and Time Shifts**
+[**1) Neutron and Gamma Pulse Separation Using Conformal Prediction under Noise and Time Shifts**](https://github.com/jegorov-oksenenko-research/neutron-gamma-conformal-prediction)
 
 **Authors**: Elina Oksenenko, Aleksandr Egorov, Irina Zaitseva, Dmitry Shlaev, Tatiana Smirnova, Natalya Breider.
 
@@ -47,7 +47,7 @@ DOI: Pending assignment.
 4. Analyzed and visualized experimental results.
 5. Co-authored and edited the research paper.
 
-**2) Effect of interference between alternative quantum histories on spin-transition probabilities in a two-particle system**
+[**2) Effect of interference between alternative quantum histories on spin-transition probabilities in a two-particle system**](https://github.com/jegorov-oksenenko-research/quantum-history-interference)
 
 **Authors**: Aleksandr Egorov, Elina Oksenenko
 
