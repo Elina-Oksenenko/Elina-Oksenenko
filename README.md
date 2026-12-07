@@ -77,8 +77,6 @@ Technical details and unpublished findings are intentionally withheld pending fu
 
 ## Academic Documents
 
-<details>
-<summary>Education and academic records</summary>
 
 - [Academic Record](https://github.com/Elina-Oksenenko/academic-portfolio/blob/main/Elina_Oksenenko_Academic_Record.pdf)
 - [Selected Physics and Mathematics Modules](https://github.com/Elina-Oksenenko/academic-portfolio/blob/main/RSHU_Physics_Geophysics_Curriculum_English%20(1).pdf)
