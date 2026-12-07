@@ -36,8 +36,6 @@ I am a third-year undergraduate physics student at the Russian State Hydrometeor
 
 Publication link: Pending publication.
 
-Project repository: Coming soon.
-
 DOI: Pending assignment.
 
 **My research focus**: Signal Processing and Computational Experiments
@@ -57,8 +55,6 @@ DOI: Pending assignment.
 **Abstract:** In a two-spin exchange model, an intermediate measurement can leave the transition probability unchanged even when a phase pulse reveals strong interference. . We derive exact parameters for full fringe contrast. In numerical optimisation of the Lindblad model, pure dephasing preserved the equality of the optimal exchange times, whereas irreversible population transfer broke this symmetry.
 
 Publication link: Pending publication.
-
-Project repository: Coming soon.
 
 DOI: Not available.
 
