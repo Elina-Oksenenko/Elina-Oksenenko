@@ -1,5 +1,6 @@
-[README.md](https://github.com/user-attachments/files/35978554/README.md)
-![Elina Oksenenko — Academic Portfolio](assets/banner.svg)
+<p align="center">
+  <img src="./assest/banner.svg" width="100%" alt="Elina Oksenenko — Academic Portfolio">
+</p>
 
 <p align="center">
   <a href="mailto:elin441144@gmail.com">Email</a>
